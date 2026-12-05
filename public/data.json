@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T18:59:54.225811+09:00",
-  "generated_at_label": "2026-12-05 18:59",
+  "generated_at": "2026-12-06T06:12:48.932927+09:00",
+  "generated_at_label": "2026-12-06 06:12",
   "base_store": {
     "id": "gyomu",
     "label": "業務スーパー 練馬駅前店",
@@ -80,28 +80,7 @@
         "period_text": null,
         "updated_at": "2026-08-27"
       },
-      "candidates": [
-        {
-          "store": "mirabelle",
-          "store_label": "スーパーみらべる 練馬春日町店",
-          "name": "若鶏ムネ肉(3枚)",
-          "maker": "国内産(一部解凍品を含む)",
-          "size": "100g当り",
-          "price": 75.0,
-          "unit_price": 75.0,
-          "units": 1.0,
-          "comparable": true,
-          "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-          "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-          "image": "pages/mirabelle/2026.12.04/17-1_r2c2.jpg",
-          "bbox": [
-            0.0,
-            0.0,
-            0.2,
-            0.2
-          ]
-        }
-      ]
+      "candidates": []
     },
     {
       "id": "carrot",
@@ -405,26 +384,6 @@
             0.22,
             0.2,
             0.4,
-            0.2
-          ]
-        },
-        {
-          "store": "mirabelle",
-          "store_label": "スーパーみらべる 練馬春日町店",
-          "name": "牧場牛乳",
-          "maker": "ジャパンミートオリジナル",
-          "size": "1000ml",
-          "price": 205.0,
-          "unit_price": 205.0,
-          "units": 1.0,
-          "comparable": true,
-          "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-          "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-          "image": "pages/mirabelle/2026.12.04/17-1_r1c2.jpg",
-          "bbox": [
-            0.7,
-            0.68,
-            0.2,
             0.2
           ]
         },
@@ -11601,68 +11560,6 @@
       "category_source": "抽出時の指定"
     },
     {
-      "name": "きゃべつ",
-      "maker": "千葉県産などの国内産",
-      "size": "1個",
-      "each": false,
-      "price_excl": 178,
-      "price_incl": 193,
-      "frozen": false,
-      "note": "夕市15:00〜17:30まで、12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "野菜・果物",
-      "bbox": [
-        0.3,
-        0.1,
-        0.25,
-        0.3
-      ],
-      "price": 193.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r1c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "きゅうり",
-      "maker": "宮崎県産などの国内産",
-      "size": "1袋",
-      "each": false,
-      "price_excl": 198,
-      "price_incl": 214,
-      "frozen": false,
-      "note": "朝市9:00〜12:30まで、12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "野菜・果物",
-      "bbox": [
-        0.55,
-        0.05,
-        0.2,
-        0.25
-      ],
-      "price": 214.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
       "name": "こしひかり",
       "maker": "福島県産(令和8年産)",
       "size": "5kg",
@@ -11691,37 +11588,6 @@
       "validity_source": "抽出時の指定",
       "status": "today",
       "date_label": "7日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "だしの素",
-      "maker": "ヤマキ",
-      "size": "4g×51P",
-      "each": false,
-      "price_excl": 279,
-      "price_incl": 302,
-      "frozen": false,
-      "note": "12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "調味料・加工食品",
-      "bbox": [
-        0.3,
-        0.68,
-        0.2,
-        0.2
-      ],
-      "price": 302.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r1c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -11784,68 +11650,6 @@
       "validity_source": "チラシの期間",
       "status": "today",
       "date_label": "7日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "とちおとめ又はとちあいか",
-      "maker": "栃木県産などの国内産",
-      "size": "パック",
-      "each": false,
-      "price_excl": 598,
-      "price_incl": 646,
-      "frozen": false,
-      "note": "12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "野菜・果物",
-      "bbox": [
-        0.78,
-        0.33,
-        0.2,
-        0.2
-      ],
-      "price": 646.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "とまと",
-      "maker": "栃木県産などの国内産",
-      "size": "3〜4個入、1パック",
-      "each": false,
-      "price_excl": 398,
-      "price_incl": 430,
-      "frozen": false,
-      "note": "12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "野菜・果物",
-      "bbox": [
-        0.55,
-        0.33,
-        0.2,
-        0.2
-      ],
-      "price": 430.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -11939,37 +11743,6 @@
       "validity_source": "チラシの期間",
       "status": "today",
       "date_label": "7日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "カンタン酢",
-      "maker": "ミツカン",
-      "size": "800ml",
-      "each": false,
-      "price_excl": 279,
-      "price_incl": 302,
-      "frozen": false,
-      "note": "12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "調味料・加工食品",
-      "bbox": [
-        0.78,
-        0.6,
-        0.2,
-        0.2
-      ],
-      "price": 302.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -12221,37 +11994,6 @@
       "category_source": "抽出時の指定"
     },
     {
-      "name": "ボイルズワイガニ",
-      "maker": "ロシア産",
-      "size": "350g入・1パック",
-      "each": false,
-      "price_excl": 1980,
-      "price_incl": 2139,
-      "frozen": false,
-      "note": "魚の日大特価セール!!毎月第1・第3(土曜日)、12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "魚",
-      "bbox": [
-        0.3,
-        0.0,
-        0.3,
-        0.15
-      ],
-      "price": 2139.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r2c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
       "name": "マリー・チョイス ムーンライト・チョコチップクッキー",
       "maker": "森永製菓",
       "size": "各1箱",
@@ -12342,68 +12084,6 @@
       "validity_source": "チラシの期間",
       "status": "today",
       "date_label": "7日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "三元豚ロースしゃぶしゃぶ用",
-      "maker": "メキシコ産他",
-      "size": "100g当り",
-      "each": false,
-      "price_excl": 109,
-      "price_incl": 118,
-      "frozen": false,
-      "note": "ロース肉がお買い得!、12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "肉",
-      "bbox": [
-        0.0,
-        0.65,
-        0.25,
-        0.3
-      ],
-      "price": 118.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r1c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "三元豚肩ブロック(L)",
-      "maker": "米国産",
-      "size": "400g",
-      "each": false,
-      "price_excl": 99,
-      "price_incl": 107,
-      "frozen": false,
-      "note": "ブロック肉がお買い得!!、ジャンボパックがお買い得!、12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "肉",
-      "bbox": [
-        0.55,
-        0.1,
-        0.2,
-        0.15
-      ],
-      "price": 107.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r2c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -12562,37 +12242,6 @@
       "category_source": "抽出時の指定"
     },
     {
-      "name": "塩数の子",
-      "maker": "アメリカ産",
-      "size": "100g当り",
-      "each": false,
-      "price_excl": 580,
-      "price_incl": 627,
-      "frozen": false,
-      "note": "魚の日大特価セール!!、12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "魚",
-      "bbox": [
-        0.2,
-        0.15,
-        0.25,
-        0.15
-      ],
-      "price": 627.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r2c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
       "name": "家族のだんらん茶碗むし3P",
       "maker": "ふじや",
       "size": "110g×3",
@@ -12621,37 +12270,6 @@
       "validity_source": "チラシの期間",
       "status": "today",
       "date_label": "7日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "小さなチョコパイ・濃厚仕立て・たっぷりチョコ",
-      "maker": "ロッテ",
-      "size": "各6個入",
-      "each": false,
-      "price_excl": 158,
-      "price_incl": 171,
-      "frozen": false,
-      "note": "12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "お菓子・アイス",
-      "bbox": [
-        0.5,
-        0.68,
-        0.2,
-        0.2
-      ],
-      "price": 171.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r1c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -12686,68 +12304,6 @@
       "category_source": "抽出時の指定"
     },
     {
-      "name": "早生みかん",
-      "maker": "愛媛県産などの国内産",
-      "size": "2Lサイズ(4kg入・1箱)",
-      "each": false,
-      "price_excl": 1580,
-      "price_incl": 1707,
-      "frozen": false,
-      "note": "12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "野菜・果物",
-      "bbox": [
-        0.5,
-        0.45,
-        0.2,
-        0.2
-      ],
-      "price": 1707.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r1c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "最強どん兵衛博多ごぼう天うどん",
-      "maker": "日清食品",
-      "size": "103g",
-      "each": false,
-      "price_excl": 111,
-      "price_incl": 120,
-      "frozen": false,
-      "note": "12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "米・パン・麺",
-      "bbox": [
-        0.55,
-        0.6,
-        0.2,
-        0.2
-      ],
-      "price": 120.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
       "name": "無調整豆乳・カロリー45%オフ豆乳",
       "maker": "マルサン",
       "size": "各1000ml",
@@ -12776,37 +12332,6 @@
       "validity_source": "チラシの期間",
       "status": "today",
       "date_label": "7日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "焼いておいしい絹厚揚げ",
-      "maker": "相模屋",
-      "size": "2枚入",
-      "each": false,
-      "price_excl": 88,
-      "price_incl": 96,
-      "frozen": false,
-      "note": "12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "卵・乳製品・大豆製品",
-      "bbox": [
-        0.97,
-        0.6,
-        0.03,
-        0.2
-      ],
-      "price": 96.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -12848,37 +12373,6 @@
       "price_excl": 189,
       "price_incl": 205,
       "frozen": false,
-      "note": "ジャパンミートオリジナル商品、12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "卵・乳製品・大豆製品",
-      "bbox": [
-        0.7,
-        0.68,
-        0.2,
-        0.2
-      ],
-      "price": 205.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r1c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "牧場牛乳",
-      "maker": "ジャパンミートオリジナル",
-      "size": "1000ml",
-      "each": false,
-      "price_excl": 189,
-      "price_incl": 205,
-      "frozen": false,
       "note": "ジャパンミートオリジナル商品",
       "valid_from": "2026-12-05",
       "valid_to": "2026-12-07",
@@ -12900,37 +12394,6 @@
       "validity_source": "チラシの期間",
       "status": "today",
       "date_label": "7日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "甘塩銀鮭切身",
-      "maker": "チリ産(養殖・解凍)",
-      "size": "3切入、1パック",
-      "each": false,
-      "price_excl": 399,
-      "price_incl": 431,
-      "frozen": false,
-      "note": "魚の日大特価セール!!、12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "魚",
-      "bbox": [
-        0.45,
-        0.15,
-        0.25,
-        0.15
-      ],
-      "price": 431.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r2c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -12965,37 +12428,6 @@
       "category_source": "抽出時の指定"
     },
     {
-      "name": "若鶏ムネ肉(3枚)",
-      "maker": "国内産(一部解凍品を含む)",
-      "size": "100g当り",
-      "each": false,
-      "price_excl": 69,
-      "price_incl": 75,
-      "frozen": false,
-      "note": "12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "肉",
-      "bbox": [
-        0.0,
-        0.0,
-        0.2,
-        0.2
-      ],
-      "price": 75.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r2c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
       "name": "若鶏モモ肉(4枚)",
       "maker": "ブラジル産(解凍)",
       "size": "100g当り",
@@ -13024,37 +12456,6 @@
       "validity_source": "チラシの期間",
       "status": "today",
       "date_label": "7日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "長ねぎ",
-      "maker": "岩手県産などの国内産",
-      "size": "1束",
-      "each": false,
-      "price_excl": 158,
-      "price_incl": 171,
-      "frozen": false,
-      "note": "12月5日(土)限り日替り超特価品",
-      "valid_from": "2026-12-05",
-      "valid_to": "2026-12-05",
-      "category": "野菜・果物",
-      "bbox": [
-        0.3,
-        0.45,
-        0.2,
-        0.2
-      ],
-      "price": 171.0,
-      "store": "mirabelle",
-      "store_label": "スーパーみらべる 練馬春日町店",
-      "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
-      "period_text": "広告商品売出期間 12月5日(土)〜12月7日(月)",
-      "period_end": "2026-12-07",
-      "image": "pages/mirabelle/2026.12.04/17-1_r1c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13240,7 +12641,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "6日(日)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13457,7 +12858,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "6日(日)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13674,7 +13075,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "6日(日)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13829,7 +13230,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "6日(日)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13984,7 +13385,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "6日(日)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14883,7 +14284,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "6日(日)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14914,7 +14315,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "6日(日)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14976,7 +14377,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "6日(日)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15007,7 +14408,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "6日(日)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15038,7 +14439,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "6日(日)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15317,7 +14718,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "6日(日)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15441,7 +14842,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "6日(日)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15565,7 +14966,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "6日(日)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15626,8 +15027,8 @@
       "image": "pages/mirabelle/2026.12.04/17-2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "6日(日)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15657,8 +15058,8 @@
       "image": "pages/mirabelle/2026.12.04/17-2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "6日(日)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15688,8 +15089,8 @@
       "image": "pages/mirabelle/2026.12.04/17-2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "6日(日)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15719,8 +15120,8 @@
       "image": "pages/mirabelle/2026.12.04/17-2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "6日(日)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15750,8 +15151,8 @@
       "image": "pages/mirabelle/2026.12.04/17-2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "6日(日)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15781,8 +15182,8 @@
       "image": "pages/mirabelle/2026.12.04/17-2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "6日(日)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15812,8 +15213,8 @@
       "image": "pages/mirabelle/2026.12.04/17-2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "6日(日)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15843,8 +15244,8 @@
       "image": "pages/mirabelle/2026.12.04/17-2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "6日(日)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16812,19 +16213,19 @@
   "categories": [
     {
       "name": "野菜・果物",
-      "count": 37
+      "count": 31
     },
     {
       "name": "肉",
-      "count": 28
+      "count": 25
     },
     {
       "name": "魚",
-      "count": 35
+      "count": 32
     },
     {
       "name": "卵・乳製品・大豆製品",
-      "count": 32
+      "count": 30
     },
     {
       "name": "惣菜・弁当",
@@ -16836,7 +16237,7 @@
     },
     {
       "name": "お菓子・アイス",
-      "count": 58
+      "count": 57
     },
     {
       "name": "飲み物・お酒",
@@ -16844,11 +16245,11 @@
     },
     {
       "name": "米・パン・麺",
-      "count": 62
+      "count": 61
     },
     {
       "name": "調味料・加工食品",
-      "count": 97
+      "count": 95
     },
     {
       "name": "日用品",
@@ -21811,7 +21212,7 @@
       ]
     }
   ],
-  "expired_hidden": 4160,
+  "expired_hidden": 4178,
   "duplicates_merged": 291,
   "stale_pages_ignored": 1078
 }
