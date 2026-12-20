@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T16:39:11.632443+09:00",
-  "generated_at_label": "2026-12-20 16:39",
+  "generated_at": "2026-12-21T03:06:07.333820+09:00",
+  "generated_at_label": "2026-12-21 03:06",
   "base_store": {
     "id": "gyomu",
     "label": "業務スーパー 練馬駅前店",
@@ -124,6 +124,21 @@
             0.14,
             0.15
           ]
+        },
+        {
+          "store": "summit",
+          "store_label": "サミット 練馬春日町店",
+          "name": "若どりむね肉",
+          "maker": "国内産",
+          "size": "100g",
+          "price": 81.0,
+          "unit_price": 81.0,
+          "units": 1.0,
+          "comparable": true,
+          "period_text": "広告売り出し期間 12月21日(月)→25日(金)、Happy クリスマス!",
+          "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
+          "image": "pages/summit/9358037012906/9358037012906_p1_r2c1.jpg",
+          "bbox": null
         }
       ]
     },
@@ -197,7 +212,23 @@
         "period_text": null,
         "updated_at": "2026-08-27"
       },
-      "candidates": []
+      "candidates": [
+        {
+          "store": "summit",
+          "store_label": "サミット 練馬春日町店",
+          "name": "鮮度にこだわったたまごです。白",
+          "maker": null,
+          "size": "10コ入",
+          "price": 321.84,
+          "unit_price": 32.18,
+          "units": 10.0,
+          "comparable": true,
+          "period_text": "広告売り出し期間 12月21日(月)→25日(金)、Happyクリスマス!、クリスマスポットパイ",
+          "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
+          "image": "pages/summit/9358037012906/9358037012906_p1_r2c2.jpg",
+          "bbox": null
+        }
+      ]
     },
     {
       "id": "onion",
@@ -13520,7 +13551,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13551,7 +13582,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13582,7 +13613,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13644,7 +13675,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13675,7 +13706,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13706,7 +13737,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13737,7 +13768,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13768,7 +13799,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13799,7 +13830,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13830,7 +13861,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13861,7 +13892,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13892,7 +13923,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13923,7 +13954,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13954,7 +13985,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -13985,7 +14016,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14016,7 +14047,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14047,7 +14078,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14078,7 +14109,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14109,7 +14140,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14140,7 +14171,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14171,7 +14202,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14197,7 +14228,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14228,7 +14259,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14285,120 +14316,6 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "あっさりおいしい カップヌードル しょうゆ",
-      "maker": "日清",
-      "size": "57g",
-      "each": true,
-      "price_excl": 99,
-      "price_incl": 106.92,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "米・パン・麺",
-      "bbox": null,
-      "price": 106.92,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "あっさりおいしい カップヌードル シーフード",
-      "maker": "日清",
-      "size": "60g",
-      "each": true,
-      "price_excl": 99,
-      "price_incl": 106.92,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "米・パン・麺",
-      "bbox": null,
-      "price": 106.92,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "あっさりおいしいカップヌードル しょうゆ",
-      "maker": "日清",
-      "size": "57g",
-      "each": true,
-      "price_excl": null,
-      "price_incl": 99,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "米・パン・麺",
-      "bbox": [
-        0.0,
-        0.73,
-        0.15,
-        0.15
-      ],
-      "price": 99.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "あっさりおいしいカップヌードル シーフード",
-      "maker": "日清",
-      "size": "60g",
-      "each": true,
-      "price_excl": null,
-      "price_incl": 99,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "米・パン・麺",
-      "bbox": [
-        0.0,
-        0.73,
-        0.15,
-        0.15
-      ],
-      "price": 99.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
       "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
@@ -14425,7 +14342,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14456,7 +14373,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14487,7 +14404,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14513,7 +14430,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14539,7 +14456,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14570,7 +14487,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14601,7 +14518,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14627,7 +14544,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14745,63 +14662,6 @@
       "category_source": "抽出時の指定"
     },
     {
-      "name": "ご馳走にぎり(本鮪赤身や活〆真鯛が入った)",
-      "maker": null,
-      "size": "1パック",
-      "each": false,
-      "price_excl": 990,
-      "price_incl": 1069.2,
-      "frozen": false,
-      "note": "19日(土)・20日(日)限り",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "惣菜・弁当",
-      "bbox": null,
-      "price": 1069.2,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)、お総菜、精肉・鮮魚・米",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p2_r2c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "ご馳走にぎり(本鮪赤身・活メ真鯛入り)",
-      "maker": null,
-      "size": "1パック",
-      "each": false,
-      "price_excl": 990,
-      "price_incl": 1069.2,
-      "frozen": false,
-      "note": "19日(土)・20日(日)限り",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "惣菜・弁当",
-      "bbox": [
-        0.25,
-        0.3,
-        0.12,
-        0.15
-      ],
-      "price": 1069.2,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)〜21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p2_r1c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
       "name": "にんじん M",
       "maker": "千葉県などの国内産",
       "size": "3本1袋",
@@ -14829,7 +14689,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14855,7 +14715,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14917,7 +14777,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14943,7 +14803,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -14974,7 +14834,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15035,32 +14895,6 @@
       "category_source": "抽出時の指定"
     },
     {
-      "name": "やさしい甘さに仕上げた牛すき焼重",
-      "maker": null,
-      "size": "1パック",
-      "each": false,
-      "price_excl": 690,
-      "price_incl": 745.2,
-      "frozen": false,
-      "note": "19日(土)・20日(日)限り",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "惣菜・弁当",
-      "bbox": null,
-      "price": 745.2,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)、お総菜、精肉・鮮魚・米",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p2_r2c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
       "name": "やわらか若鶏から揚げ ボリュームパック",
       "maker": "味の素",
       "size": "270g",
@@ -15088,7 +14922,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15180,63 +15014,6 @@
       "category_source": "抽出時の指定"
     },
     {
-      "name": "わけありサンふじ 大玉",
-      "maker": "青森県産",
-      "size": "4コ入1袋",
-      "each": false,
-      "price_excl": null,
-      "price_incl": 598,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "野菜・果物",
-      "bbox": [
-        0.0,
-        0.3,
-        0.1,
-        0.12
-      ],
-      "price": 598.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "わけありサンふじ 大玉",
-      "maker": "青森県産",
-      "size": "4コ入1袋",
-      "each": false,
-      "price_excl": 598,
-      "price_incl": 645.84,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "野菜・果物",
-      "bbox": null,
-      "price": 645.84,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
       "name": "アポロチョコ",
       "maker": "明治",
       "size": "46g",
@@ -15264,7 +15041,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15295,7 +15072,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15321,7 +15098,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15352,7 +15129,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15378,7 +15155,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15409,7 +15186,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15435,7 +15212,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15466,7 +15243,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15492,7 +15269,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15580,32 +15357,6 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "オニオンリングフライ(大)",
-      "maker": null,
-      "size": "1パック",
-      "each": true,
-      "price_excl": 395,
-      "price_incl": 426.6,
-      "frozen": false,
-      "note": "お総菜各種よりどりセール。より2パック750円(税込810.00円)、よりどり3パック1,100円(税込1,188.00円)。シューストリングポテト・薄衣仕立ての海老フライ4本も対象",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "惣菜・弁当",
-      "bbox": null,
-      "price": 426.6,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)、お総菜、精肉・鮮魚・米",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p2_r2c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
       "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
@@ -15637,7 +15388,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15663,7 +15414,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15694,7 +15445,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15720,7 +15471,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15839,7 +15590,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15896,7 +15647,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15922,7 +15673,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15948,7 +15699,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -15978,63 +15729,6 @@
       "image": "pages/summit/1784147009733/1784147009733_p2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "today",
-      "date_label": "21日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "コッペパン ジャム&マーガリン",
-      "maker": "ヤマザキ",
-      "size": "1コ",
-      "each": false,
-      "price_excl": null,
-      "price_incl": 90,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "米・パン・麺",
-      "bbox": [
-        0.37,
-        0.73,
-        0.1,
-        0.18
-      ],
-      "price": 90.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "コッペパン ジャム&マーガリン",
-      "maker": "ヤマザキ",
-      "size": "1コ",
-      "each": false,
-      "price_excl": 90,
-      "price_incl": 97.2,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "米・パン・麺",
-      "bbox": null,
-      "price": 97.2,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
       "status": "today",
       "date_label": "今日限り",
       "category_source": "抽出時の指定"
@@ -16067,7 +15761,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16093,7 +15787,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16123,151 +15817,6 @@
       "image": "pages/summit/1784147009733/1784147009733_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "today",
-      "date_label": "21日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "ゴロッと挽肉のミートラザニア",
-      "maker": null,
-      "size": "1パック",
-      "each": false,
-      "price_excl": 590,
-      "price_incl": 637.2,
-      "frozen": false,
-      "note": "19日(土)・20日(日)限り",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "惣菜・弁当",
-      "bbox": null,
-      "price": 637.2,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)、お総菜、精肉・鮮魚・米",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p2_r2c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "サランラップ ミニ徳用",
-      "maker": "旭化成",
-      "size": "22cm×50m",
-      "each": false,
-      "price_excl": 298,
-      "price_incl": 327.8,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "日用品",
-      "bbox": [
-        0.47,
-        0.73,
-        0.12,
-        0.18
-      ],
-      "price": 327.8,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "サランラップ レギュラー徳用",
-      "maker": "旭化成",
-      "size": "30cm×50m",
-      "each": false,
-      "price_excl": 398,
-      "price_incl": 437.8,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "日用品",
-      "bbox": [
-        0.47,
-        0.85,
-        0.12,
-        0.15
-      ],
-      "price": 437.8,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "サンふじ 中玉",
-      "maker": "青森県産(JAつがる弘前より)",
-      "size": "1コ",
-      "each": false,
-      "price_excl": null,
-      "price_incl": 158,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "野菜・果物",
-      "bbox": [
-        0.0,
-        0.18,
-        0.1,
-        0.18
-      ],
-      "price": 158.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "サンふじ 中玉",
-      "maker": "青森県産 JAつがる弘前",
-      "size": "1コ",
-      "each": false,
-      "price_excl": 158,
-      "price_incl": 170.64,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "野菜・果物",
-      "bbox": null,
-      "price": 170.64,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
       "status": "today",
       "date_label": "今日限り",
       "category_source": "抽出時の指定"
@@ -16300,7 +15849,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16323,63 +15872,6 @@
       "period_text": "広告売り出し期間 12月19日(土)→21日(月)、おうち鍋",
       "period_end": "2026-12-21",
       "image": "pages/summit/9358037012906/1784147009733_p2_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "21日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "シュリンプカクテル(カクテルソース・生食用)",
-      "maker": null,
-      "size": "150g入1パック",
-      "each": false,
-      "price_excl": null,
-      "price_incl": 798,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "魚",
-      "bbox": [
-        0.22,
-        0.62,
-        0.15,
-        0.2
-      ],
-      "price": 798.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "シュリンプカクテル(カクテルソース・生食用)",
-      "maker": null,
-      "size": "150g入1パック",
-      "each": false,
-      "price_excl": 798,
-      "price_incl": 861.84,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "魚",
-      "bbox": null,
-      "price": 861.84,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
@@ -16414,32 +15906,6 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "シューストリングポテト",
-      "maker": null,
-      "size": "1パック",
-      "each": true,
-      "price_excl": 395,
-      "price_incl": 426.6,
-      "frozen": false,
-      "note": "お総菜各種よりどりセール。より2パック750円(税込810.00円)、よりどり3パック1,100円(税込1,188.00円)。オニオンリングフライ(大)・薄衣仕立ての海老フライ4本も対象",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "惣菜・弁当",
-      "bbox": null,
-      "price": 426.6,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)、お総菜、精肉・鮮魚・米",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p2_r2c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
       "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
@@ -16471,7 +15937,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16497,7 +15963,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16528,7 +15994,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16616,7 +16082,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16647,7 +16113,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16678,7 +16144,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16704,7 +16170,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16735,7 +16201,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16766,7 +16232,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16797,7 +16263,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16828,7 +16294,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16859,7 +16325,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -16882,63 +16348,6 @@
       "period_text": "広告売り出し期間 12月19日(土)→21日(月)、もうすぐCHRISTMAS",
       "period_end": "2026-12-21",
       "image": "pages/summit/9358037012906/1784147009733_p2_r1c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "21日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "トマト(パック)",
-      "maker": "熊本県などの国内産",
-      "size": "1パック",
-      "each": false,
-      "price_excl": null,
-      "price_incl": 398,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "野菜・果物",
-      "bbox": [
-        0.2,
-        0.2,
-        0.12,
-        0.2
-      ],
-      "price": 398.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "トマト(パック)",
-      "maker": "熊本県などの国内産",
-      "size": "1パック",
-      "each": false,
-      "price_excl": 398,
-      "price_incl": 429.84,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "野菜・果物",
-      "bbox": null,
-      "price": 429.84,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
@@ -16973,7 +16382,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17030,7 +16439,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17056,7 +16465,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17087,7 +16496,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17118,7 +16527,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17144,7 +16553,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17232,7 +16641,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17289,7 +16698,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17346,7 +16755,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17407,37 +16816,6 @@
       "category_source": "抽出時の指定"
     },
     {
-      "name": "刺身用 生アトランティックサーモン(養殖)",
-      "maker": "ノルウェー産",
-      "size": "100g",
-      "each": false,
-      "price_excl": null,
-      "price_incl": 598,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "魚",
-      "bbox": [
-        0.22,
-        0.42,
-        0.15,
-        0.2
-      ],
-      "price": 598.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
       "name": "北海道シチュー クリーム",
       "maker": "ハウス",
       "size": "180g",
@@ -17460,7 +16838,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17491,7 +16869,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17522,7 +16900,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17548,7 +16926,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17636,7 +17014,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17667,7 +17045,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17812,7 +17190,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17838,7 +17216,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17864,7 +17242,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17890,7 +17268,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17916,7 +17294,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17942,7 +17320,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17968,7 +17346,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -17999,7 +17377,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -18030,7 +17408,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -18089,63 +17467,6 @@
       "period_text": "12月19日(土)→21日(月)",
       "period_end": "2026-12-21",
       "image": "pages/summit/1784147009733/1784147009733_p1_r2c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "21日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "本まぐろ中トロ入 お刺身盛合せ(5種盛)",
-      "maker": null,
-      "size": "1パック",
-      "each": false,
-      "price_excl": null,
-      "price_incl": 1280,
-      "frozen": false,
-      "note": "盛合せ内容は一例です",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "魚",
-      "bbox": [
-        0.0,
-        0.42,
-        0.22,
-        0.28
-      ],
-      "price": 1280.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "本まぐろ中トロ入 お刺身盛合せ(5種盛)",
-      "maker": null,
-      "size": "1パック",
-      "each": false,
-      "price_excl": 1280,
-      "price_incl": 1382.4,
-      "frozen": false,
-      "note": "盛合せ内容は一例です",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "魚",
-      "bbox": null,
-      "price": 1382.4,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
@@ -18299,32 +17620,6 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "洋風寿司セット(ローストビーフ&サーモン)",
-      "maker": null,
-      "size": "1パック",
-      "each": false,
-      "price_excl": 888,
-      "price_incl": 959.04,
-      "frozen": false,
-      "note": "19日(土)・20日(日)限り。あさ10時からの品え替えです",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "惣菜・弁当",
-      "bbox": null,
-      "price": 959.04,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)、お総菜、精肉・鮮魚・米",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p2_r2c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
       "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
@@ -18351,7 +17646,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -18381,63 +17676,6 @@
       "image": "pages/summit/1784147009733/1784147009733_p2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "today",
-      "date_label": "21日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "海鮮を味わう具だくさん太巻",
-      "maker": null,
-      "size": "4巻1パック",
-      "each": false,
-      "price_excl": 590,
-      "price_incl": 637.2,
-      "frozen": false,
-      "note": "19日(土)・20日(日)限り",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "惣菜・弁当",
-      "bbox": null,
-      "price": 637.2,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)、お総菜、精肉・鮮魚・米",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p2_r2c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "海鮮を味わう具だくさん太巻き",
-      "maker": null,
-      "size": "4本1パック",
-      "each": false,
-      "price_excl": 590,
-      "price_incl": 637.2,
-      "frozen": false,
-      "note": "19日(土)・20日(日)限り",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "惣菜・弁当",
-      "bbox": [
-        0.4,
-        0.3,
-        0.1,
-        0.15
-      ],
-      "price": 637.2,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)〜21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p2_r1c2.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
       "status": "today",
       "date_label": "今日限り",
       "category_source": "抽出時の指定"
@@ -18470,7 +17708,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -18501,7 +17739,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -18620,7 +17858,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -18646,7 +17884,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -18677,7 +17915,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -18703,7 +17941,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -18738,94 +17976,6 @@
       "category_source": "抽出時の指定"
     },
     {
-      "name": "爽健美茶",
-      "maker": "コカ・コーラ",
-      "size": "2L",
-      "each": true,
-      "price_excl": null,
-      "price_incl": 138,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "飲み物・お酒",
-      "bbox": [
-        0.15,
-        0.73,
-        0.1,
-        0.15
-      ],
-      "price": 138.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "爽健美茶",
-      "maker": "コカ・コーラ",
-      "size": "2L×6",
-      "each": true,
-      "price_excl": null,
-      "price_incl": 798,
-      "frozen": false,
-      "note": "ケースで買うと更にお得",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "飲み物・お酒",
-      "bbox": [
-        0.15,
-        0.85,
-        0.1,
-        0.15
-      ],
-      "price": 798.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "爽健美茶",
-      "maker": "コカ・コーラ",
-      "size": "2L",
-      "each": true,
-      "price_excl": 138,
-      "price_incl": 149.04,
-      "frozen": false,
-      "note": "ケースで買うと更にお得!2L×6 各798円(税込861.84円)",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "飲み物・お酒",
-      "bbox": null,
-      "price": 149.04,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
       "name": "牛すき焼重",
       "maker": null,
       "size": "1パック",
@@ -18853,7 +18003,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -18884,7 +18034,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -18914,32 +18064,6 @@
       "image": "pages/summit/1784147009733/1784147009733_p2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "today",
-      "date_label": "21日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "生アトランティックサーモン(養殖) 刺身用",
-      "maker": "ノルウェー産",
-      "size": "100g",
-      "each": false,
-      "price_excl": 598,
-      "price_incl": 645.84,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "魚",
-      "bbox": null,
-      "price": 645.84,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
       "status": "today",
       "date_label": "今日限り",
       "category_source": "抽出時の指定"
@@ -18972,7 +18096,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -18995,120 +18119,6 @@
       "period_text": "広告売り出し期間 12月19日(土)→21日(月)、おうち鍋",
       "period_end": "2026-12-21",
       "image": "pages/summit/9358037012906/1784147009733_p2_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "21日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "石窯工房 シャウエッセンピザ",
-      "maker": "日本ハム",
-      "size": "1枚",
-      "each": true,
-      "price_excl": null,
-      "price_incl": 218,
-      "frozen": false,
-      "note": "19日(土)・20日(日) ボーナスポイント+20",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "惣菜・弁当",
-      "bbox": [
-        0.25,
-        0.73,
-        0.12,
-        0.2
-      ],
-      "price": 218.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "石窯工房 シャウエッセンピザ",
-      "maker": "日本ハム",
-      "size": "1枚",
-      "each": true,
-      "price_excl": 218,
-      "price_incl": 235.44,
-      "frozen": true,
-      "note": "19日(土)・20日(日) ボーナスポイント+20",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "冷凍食品",
-      "bbox": null,
-      "price": 235.44,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "石窯工房 マルゲリータ",
-      "maker": "日本ハム",
-      "size": "1枚",
-      "each": true,
-      "price_excl": null,
-      "price_incl": 218,
-      "frozen": false,
-      "note": "19日(土)・20日(日) ボーナスポイント+20",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "惣菜・弁当",
-      "bbox": [
-        0.25,
-        0.73,
-        0.12,
-        0.2
-      ],
-      "price": 218.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "石窯工房 マルゲリータ",
-      "maker": "日本ハム",
-      "size": "1枚",
-      "each": true,
-      "price_excl": 218,
-      "price_incl": 235.44,
-      "frozen": true,
-      "note": "19日(土)・20日(日) ボーナスポイント+20",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "冷凍食品",
-      "bbox": null,
-      "price": 235.44,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
@@ -19147,94 +18157,6 @@
       "category_source": "抽出時の指定"
     },
     {
-      "name": "綾鷹",
-      "maker": "コカ・コーラ",
-      "size": "2L",
-      "each": true,
-      "price_excl": null,
-      "price_incl": 138,
-      "frozen": false,
-      "note": null,
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "飲み物・お酒",
-      "bbox": [
-        0.15,
-        0.73,
-        0.1,
-        0.15
-      ],
-      "price": 138.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "綾鷹",
-      "maker": "コカ・コーラ",
-      "size": "2L×6",
-      "each": true,
-      "price_excl": null,
-      "price_incl": 798,
-      "frozen": false,
-      "note": "ケースで買うと更にお得",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "飲み物・お酒",
-      "bbox": [
-        0.15,
-        0.85,
-        0.1,
-        0.15
-      ],
-      "price": 798.0,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "綾鷹",
-      "maker": "コカ・コーラ",
-      "size": "2L",
-      "each": true,
-      "price_excl": 138,
-      "price_incl": 149.04,
-      "frozen": false,
-      "note": "ケースで買うと更にお得!2L×6 各798円(税込861.84円)",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "飲み物・お酒",
-      "bbox": null,
-      "price": 149.04,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
-      "status": "today",
-      "date_label": "今日限り",
-      "category_source": "抽出時の指定"
-    },
-    {
       "name": "脱臭炭 冷蔵庫用",
       "maker": "エステー",
       "size": "140g",
@@ -19262,7 +18184,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -19293,7 +18215,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -19324,7 +18246,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -19354,32 +18276,6 @@
       "image": "pages/summit/1784147009733/1784147009733_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "today",
-      "date_label": "21日(月)まで",
-      "category_source": "抽出時の指定"
-    },
-    {
-      "name": "薄衣仕立ての海老フライ",
-      "maker": null,
-      "size": "4本1パック",
-      "each": true,
-      "price_excl": 395,
-      "price_incl": 426.6,
-      "frozen": false,
-      "note": "お総菜各種よりどりセール。より2パック750円(税込810.00円)、よりどり3パック1,100円(税込1,188.00円)。シューストリングポテト・オニオンリングフライ(大)も対象",
-      "valid_from": "2026-12-19",
-      "valid_to": "2026-12-20",
-      "category": "惣菜・弁当",
-      "bbox": null,
-      "price": 426.6,
-      "store": "summit",
-      "store_label": "サミット 練馬春日町店",
-      "source_url": "https://www.summitstore.co.jp/store/tokyo/post/?id=323",
-      "period_text": "広告売り出し期間 12月19日(土)→21日(月)、お総菜、精肉・鮮魚・米",
-      "period_end": "2026-12-21",
-      "image": "pages/summit/9358037012906/1784147009733_p2_r2c1.jpg",
-      "valid_days": null,
-      "validity_source": "抽出時の指定",
       "status": "today",
       "date_label": "今日限り",
       "category_source": "抽出時の指定"
@@ -19412,7 +18308,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -19443,7 +18339,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -19474,7 +18370,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -19500,7 +18396,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -19531,7 +18427,7 @@
       "valid_days": null,
       "validity_source": "チラシの期間",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -19557,7 +18453,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "21日(月)まで",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -19582,8 +18478,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p1_r2c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -19613,8 +18509,8 @@
       "image": "pages/summit/1784147009733/1784147009733_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -19639,8 +18535,8 @@
       "image": "pages/summit/9358037012906/1784147009733_p2_r2c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -19665,8 +18561,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -19691,8 +18587,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -19717,8 +18613,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -19748,8 +18644,8 @@
       "image": "pages/summit/1784147009733/1784147009733_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -19774,8 +18670,8 @@
       "image": "pages/summit/9358037012906/1784147009733_p2_r2c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -19800,8 +18696,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -19831,8 +18727,8 @@
       "image": "pages/summit/1784147009733/1784147009733_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -19857,8 +18753,8 @@
       "image": "pages/summit/9358037012906/1784147009733_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -19883,8 +18779,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p1_r2c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -19909,8 +18805,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -19935,8 +18831,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -19961,8 +18857,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -19987,8 +18883,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20018,8 +18914,8 @@
       "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -20044,8 +18940,8 @@
       "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -20070,8 +18966,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20096,8 +18992,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20122,8 +19018,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p1_r2c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜5日(火)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20148,8 +19044,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r2c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜31日(木)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20174,8 +19070,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r2c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜31日(木)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20205,8 +19101,8 @@
       "image": "pages/summit/1784147009733/1784147009733_p2_r2c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -20236,8 +19132,8 @@
       "image": "pages/summit/1784147009733/1784147009733_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -20262,8 +19158,8 @@
       "image": "pages/summit/9358037012906/1784147009733_p2_r2c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -20288,8 +19184,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20314,8 +19210,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r2c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜31日(木)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20345,8 +19241,8 @@
       "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -20371,8 +19267,8 @@
       "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -20397,8 +19293,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20423,8 +19319,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20449,8 +19345,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20475,8 +19371,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20501,8 +19397,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20527,8 +19423,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p1_r2c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20553,8 +19449,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20579,8 +19475,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20605,8 +19501,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20631,8 +19527,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20662,8 +19558,8 @@
       "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -20688,8 +19584,8 @@
       "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -20714,8 +19610,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20745,8 +19641,8 @@
       "image": "pages/summit/1784147009733/1784147009733_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -20776,8 +19672,8 @@
       "image": "pages/summit/1784147009733/1784147009733_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -20807,8 +19703,8 @@
       "image": "pages/summit/1784147009733/1784147009733_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -20833,8 +19729,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20859,8 +19755,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r2c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20885,8 +19781,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20911,8 +19807,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r2c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜31日(木)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20937,8 +19833,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r2c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20963,8 +19859,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r2c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -20989,8 +19885,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -21015,8 +19911,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜5日(火)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -21041,8 +19937,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -21067,8 +19963,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -21093,8 +19989,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -21119,8 +20015,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p1_r2c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -21145,8 +20041,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -21171,8 +20067,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -21197,8 +20093,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r2c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -21223,8 +20119,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -21249,8 +20145,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -21275,8 +20171,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -21301,8 +20197,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p1_r2c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜22日(火)",
+      "status": "today",
+      "date_label": "22日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -21327,8 +20223,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -21353,8 +20249,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r2c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -21379,8 +20275,8 @@
       "image": "pages/summit/9358037012906/9358037012906_p2_r1c2.jpg",
       "valid_days": null,
       "validity_source": "チラシの期間",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     },
     {
@@ -21410,8 +20306,8 @@
       "image": "pages/summit/1784147009733/1784147009733_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -21436,8 +20332,8 @@
       "image": "pages/summit/9358037012906/1784147009733_p1_r1c1.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)限り",
+      "status": "today",
+      "date_label": "今日限り",
       "category_source": "抽出時の指定"
     },
     {
@@ -21462,15 +20358,15 @@
       "image": "pages/summit/9358037012906/9358037012906_p1_r2c2.jpg",
       "valid_days": null,
       "validity_source": "抽出時の指定",
-      "status": "upcoming",
-      "date_label": "21日(月)〜25日(金)",
+      "status": "today",
+      "date_label": "",
       "category_source": "抽出時の指定"
     }
   ],
   "categories": [
     {
       "name": "野菜・果物",
-      "count": 29
+      "count": 23
     },
     {
       "name": "肉",
@@ -21478,7 +20374,7 @@
     },
     {
       "name": "魚",
-      "count": 38
+      "count": 32
     },
     {
       "name": "卵・乳製品・大豆製品",
@@ -21486,11 +20382,11 @@
     },
     {
       "name": "惣菜・弁当",
-      "count": 41
+      "count": 29
     },
     {
       "name": "冷凍食品",
-      "count": 15
+      "count": 13
     },
     {
       "name": "お菓子・アイス",
@@ -21498,11 +20394,11 @@
     },
     {
       "name": "飲み物・お酒",
-      "count": 196
+      "count": 190
     },
     {
       "name": "米・パン・麺",
-      "count": 69
+      "count": 63
     },
     {
       "name": "調味料・加工食品",
@@ -21510,7 +20406,7 @@
     },
     {
       "name": "日用品",
-      "count": 32
+      "count": 30
     },
     {
       "name": "その他",
@@ -27999,7 +26895,7 @@
       ]
     }
   ],
-  "expired_hidden": 4461,
-  "duplicates_merged": 973,
+  "expired_hidden": 4503,
+  "duplicates_merged": 971,
   "stale_pages_ignored": 1142
 }
