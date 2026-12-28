@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T06:03:13.023593+09:00",
-  "generated_at_label": "2026-12-29 06:03",
+  "generated_at": "2026-12-29T08:38:40.042668+09:00",
+  "generated_at_label": "2026-12-29 08:38",
   "base_store": {
     "id": "gyomu",
     "label": "業務スーパー 練馬駅前店",
@@ -22272,6 +22272,240 @@
       "extracted_at": "2026-12-01T13:19:57+09:00"
     },
     {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "12月1日(火)〜12月31日(木)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r1c1.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "12月1日(火)〜12月31日(木)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r1c2.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "12月1日(火)〜12月31日(木)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r1c3.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "12月1日(火)〜12月31日(木)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r1c4.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "12月1日(火)〜12月31日(木)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r2c1.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "12月1日(火)〜12月31日(木)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r2c2.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "12月1日(火)〜12月31日(木)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r2c3.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "12月1日(火)〜12月31日(木)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r2c4.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "12月1日(火)〜12月31日(木)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r3c1.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "12月1日(火)〜12月31日(木)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r3c2.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "12月1日(火)〜12月31日(木)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r3c3.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "12月1日(火)〜12月31日(木)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r3c4.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "2026 THANKS SALE(歳末)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r4c1.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "2026 THANKS SALE(歳末)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r4c2.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "2026 THANKS SALE(歳末)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r4c3.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "2026 THANKS SALE(歳末)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r4c4.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "2026 THANKS SALE(歳末)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r5c1.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "2026 THANKS SALE(歳末)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r5c2.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "2026 THANKS SALE(歳末)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r5c3.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "2026 THANKS SALE(歳末)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r5c4.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "2026 THANKS SALE(歳末)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r6c1.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "2026 THANKS SALE(歳末)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r6c2.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "2026 THANKS SALE(歳末)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r6c3.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "2026 THANKS SALE(歳末)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_01-1_r6c4.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "不景気をぶっとばせ!爆弾価格(関東)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_02-1_r1c1.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
+      "store": "gyomu",
+      "store_label": "業務スーパー 関東版月間特売",
+      "source_url": "https://www.gyomusuper.jp/bargain/index.php",
+      "period_text": "不景気をぶっとばせ!爆弾価格(関東)",
+      "period_end": "2026-12-31",
+      "image": "pages/gyomu/2026-12-28/bargain_east_02-1_r1c2.jpg",
+      "extracted_at": "2026-12-29T08:38:17+09:00"
+    },
+    {
       "store": "mirabelle",
       "store_label": "スーパーみらべる 練馬春日町店",
       "source_url": "http://www.super-mirabelle.jp/handbill/?shop_no=18",
@@ -29333,6 +29567,6 @@
     }
   ],
   "expired_hidden": 4925,
-  "duplicates_merged": 1436,
+  "duplicates_merged": 1517,
   "stale_pages_ignored": 1210
 }
