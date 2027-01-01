@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T18:02:33.252046+09:00",
-  "generated_at_label": "2027-01-01 18:02",
+  "generated_at": "2027-01-02T06:07:11.937157+09:00",
+  "generated_at_label": "2027-01-02 06:07",
   "base_store": {
     "id": "gyomu",
     "label": "業務スーパー 練馬駅前店",
@@ -2976,7 +2976,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "",
+      "date_label": "5日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -3002,7 +3002,7 @@
       "valid_days": null,
       "validity_source": "メモの日付",
       "status": "today",
-      "date_label": "",
+      "date_label": "5日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -3033,7 +3033,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "",
+      "date_label": "5日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -3064,7 +3064,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "",
+      "date_label": "5日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -3095,7 +3095,7 @@
       "valid_days": null,
       "validity_source": "抽出時の指定",
       "status": "today",
-      "date_label": "",
+      "date_label": "5日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
@@ -3121,7 +3121,7 @@
       "valid_days": null,
       "validity_source": "メモの日付",
       "status": "today",
-      "date_label": "",
+      "date_label": "5日(火)まで",
       "category_source": "抽出時の指定"
     },
     {
